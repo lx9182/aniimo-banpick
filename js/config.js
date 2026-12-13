@@ -1,6 +1,6 @@
 window.ABP = window.ABP || {};
 
-ABP.VERSION = '2.4.1';
+ABP.VERSION = '2.5.0';
 
 /** Defaults for a new room. The host can change them in the lobby. */
 ABP.DEFAULT_CFG = {

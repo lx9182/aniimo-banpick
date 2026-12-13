@@ -2,12 +2,12 @@
   const A = window.ABP;
   const D = A.Draft;
   const P = D.P;
-  /** Minimum Aniimo each side keeps after bans (picks - bans >= this). */
+  /** Minimum Aniimo each side keeps after bans (brought - banned >= this). */
   const MIN_KEEP = D.MIN_KEEP || 6;
 
   const PHASE_LABEL = {
     lobby: 'Lobby',
-    bring: 'Pick 8',
+    bring: 'Bring',
     ban: 'Ban',
     done: 'Done',
   };
@@ -284,7 +284,7 @@
       <main class="hero">
         <div class="kicker">DRAFT TOOL</div>
         <h1>Build your team<br><span>before the match</span></h1>
-        <p>Pick 8 · ban 2 from your opponent · play 6. No account, just a name and a room code.</p>
+        <p>Bring 8 · ban 2 from your opponent · pick 4. No account, just a name and a room code.</p>
         ${invite}
         <div class="card-box">
           <div class="field">
@@ -359,7 +359,7 @@
         </div>
         <div class="sheet-body">
           <label class="num">
-            <span>Aniimo per player</span>
+            <span>Aniimo each player brings</span>
             <input type="number" inputmode="numeric" data-cfg="bring" min="${MIN_KEEP}" max="12"
                    value="${c.bring}" ${editable ? '' : 'disabled'}>
           </label>
@@ -368,8 +368,8 @@
             <input type="number" inputmode="numeric" data-cfg="banEach" min="0" max="6"
                    value="${c.banEach}" ${editable ? '' : 'disabled'}>
           </label>
-          <p class="sheet-hint">Picks minus bans must stay at least <b>${MIN_KEEP}</b>, so each side
-            always keeps ${MIN_KEEP} Aniimo to play. Changing one value adjusts the other.</p>
+          <p class="sheet-hint">Brought minus banned must stay at least <b>${MIN_KEEP}</b>, so each
+            side always keeps ${MIN_KEEP} Aniimo to pick from. Changing one value adjusts the other.</p>
           ${!host ? '<p class="sheet-note">Only the host can change these.</p>' : ''}
           ${locked ? '<p class="sheet-note">Settings are locked once the draft has started.</p>' : ''}
           <div class="sheet-foot"><button class="btn primary wide" data-act="cfgClose">Done</button></div>
@@ -437,8 +437,8 @@
     let foot = '';
     if (r.phase === P.BRING) {
       foot = me
-        ? (r.confirmed[seat] ? 'Locked in · waiting for the opponent' : `Picked ${bring.length}/${r.cfg.bring}`)
-        : (ui.seat ? 'Picking… picks stay hidden until both confirm' : 'Picking…');
+        ? (r.confirmed[seat] ? 'Locked in · waiting for the opponent' : `Brought ${bring.length}/${r.cfg.bring}`)
+        : (ui.seat ? 'Bringing… brought Aniimo stay hidden until both confirm' : 'Bringing…');
     } else if (r.phase === P.BAN) {
       const bans = (r.bansBy[D.other(seat)] || []).length;
       foot = `${D.remaining(r, seat).length} left${bans ? ` · ${bans} banned` : ''}` +
@@ -488,7 +488,7 @@
     if (!seat) meta = 'Spectating';
     else if (r.phase === P.BRING) {
       const max = D.need(r, { pool: ui.pool });
-      meta = `<b>${Math.max(0, max - (r.bring[seat] || []).length)}</b> left to pick`;
+      meta = `<b>${Math.max(0, max - (r.bring[seat] || []).length)}</b> left to bring`;
     } else meta = `<b>${ui.pool.length}</b> in pool`;
 
     const shown = visiblePool().length;
@@ -647,14 +647,14 @@
       const max = D.need(r, { pool: ui.pool });
       const mine = seat ? r.bring[seat] : [];
       if (!seat) status = 'You are spectating this room.';
-      else if (r.confirmed[seat]) status = 'Picks locked. Waiting for the opponent…';
-      else status = `Pick <b>${max}</b> Aniimo — <b>${max - mine.length}</b> left.`;
+      else if (r.confirmed[seat]) status = 'Bring locked. Waiting for the opponent…';
+      else status = `Bring <b>${max}</b> Aniimo — <b>${max - mine.length}</b> left.`;
       if (seat) {
         if (r.confirmed[seat]) {
           btns = `<button class="btn ghost" data-act="cancelConfirm">Undo</button>`;
         } else {
           btns = `<button class="btn primary lg" data-act="confirmBring" ${mine.length === max ? '' : 'disabled'}>
-            Confirm picks (${mine.length}/${max})</button>`;
+            Confirm bring (${mine.length}/${max})</button>`;
         }
       }
     } else if (r.phase === P.BAN) {
@@ -662,7 +662,7 @@
       if (!seat) status = 'You are spectating this room.';
       else if (r.confirmed[seat]) status = 'Bans locked. Waiting for the opponent…';
       else status = left
-        ? `Ban up to <b>${r.cfg.banEach}</b> of the opponent's picks — <b>${left}</b> left.`
+        ? `Ban up to <b>${r.cfg.banEach}</b> of the opponent's Aniimo — <b>${left}</b> left.`
         : 'No bans left — confirm to finish.';
       if (seat) {
         if (r.confirmed[seat]) {
@@ -672,7 +672,8 @@
         }
       }
     } else if (r.phase === P.DONE) {
-      status = 'Draft complete — 6 Aniimo remain for each side.';
+      const keep = r.cfg.bring - r.cfg.banEach;
+      status = `Draft complete — ${keep} Aniimo remain for each side. Pick 4 to play.`;
       btns = `<button class="btn" data-act="copyResult">Copy result</button>`;
       if (isHost) btns += `<button class="btn primary" data-act="reset">New match</button>`;
     }
@@ -884,7 +885,7 @@
       }
     });
 
-    /* Match settings: keep "picks - bans >= 6" by adjusting the other value. */
+    /* Match settings: keep "brought - banned >= 6" by adjusting the other value. */
     document.addEventListener('change', (e) => {
       const t = e.target;
       const r = A.ui.room;

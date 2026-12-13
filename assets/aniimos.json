@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-12-13",
   "source": "https://wiki.aniimo.com/ (en-US)",
   "note": "Crawled from the official Aniimo wiki. id = image file name without extension. Art: assets/aniimos/<id>.webp, extra forms: assets/aniimos/<id>-<form>.webp. types = canonical element ids, stage = 1..4, forms = every non-default form.",
   "types": [
@@ -208,7 +208,16 @@
       "stage": 3,
       "img": "buffby.webp",
       "src": "Wiki_Aniimo_10613.png",
-      "forms": []
+      "forms": [
+        {
+          "id": "springwater",
+          "img": "buffby-springwater.webp",
+          "types": [
+            "wind",
+            "water"
+          ]
+        }
+      ]
     },
     {
       "id": "bulbly",
@@ -231,6 +240,26 @@
       "img": "celestis.webp",
       "src": "Wiki_Aniimo_10011.png",
       "forms": []
+    },
+    {
+      "id": "cheekie",
+      "name": "Cheekie",
+      "types": [
+        "ice"
+      ],
+      "stage": 1,
+      "img": "cheekie.webp",
+      "src": "Wiki_Aniimo_10461.png",
+      "forms": [
+        {
+          "id": "tempest",
+          "img": "cheekie-tempest.webp",
+          "types": [
+            "rock",
+            "ice"
+          ]
+        }
+      ]
     },
     {
       "id": "chirpi",
@@ -269,6 +298,34 @@
       "stage": 1,
       "img": "coinwisp.webp",
       "src": "Wiki_Aniimo_10631.png",
+      "forms": [
+        {
+          "id": "coraldune",
+          "img": "coinwisp-coraldune.webp",
+          "types": [
+            "dark",
+            "rock"
+          ]
+        },
+        {
+          "id": "snowfield",
+          "img": "coinwisp-snowfield.webp",
+          "types": [
+            "dark",
+            "ice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conchkid",
+      "name": "Conchkid",
+      "types": [
+        "ice"
+      ],
+      "stage": 3,
+      "img": "conchkid.webp",
+      "src": "Wiki_Aniimo_10464.png",
       "forms": []
     },
     {
@@ -282,6 +339,14 @@
       "img": "coraliz.webp",
       "src": "Wiki_Aniimo_10383.png",
       "forms": [
+        {
+          "id": "grotto",
+          "img": "coraliz-grotto.webp",
+          "types": [
+            "dark",
+            "rock"
+          ]
+        },
         {
           "id": "rainfall",
           "img": "coraliz-rainfall.webp",
@@ -383,6 +448,22 @@
       "src": "Wiki_Aniimo_10651.png",
       "forms": [
         {
+          "id": "coastal",
+          "img": "dewlop-coastal.webp",
+          "types": [
+            "dark",
+            "water"
+          ]
+        },
+        {
+          "id": "snowfield",
+          "img": "dewlop-snowfield.webp",
+          "types": [
+            "water",
+            "ice"
+          ]
+        },
+        {
           "id": "waterfall",
           "img": "dewlop-waterfall.webp"
         }
@@ -398,6 +479,22 @@
       "img": "dewple.webp",
       "src": "Wiki_Aniimo_10653.png",
       "forms": [
+        {
+          "id": "coastal",
+          "img": "dewple-coastal.webp",
+          "types": [
+            "dark",
+            "water"
+          ]
+        },
+        {
+          "id": "snowfield",
+          "img": "dewple-snowfield.webp",
+          "types": [
+            "water",
+            "ice"
+          ]
+        },
         {
           "id": "waterfall",
           "img": "dewple-waterfall.webp"
@@ -435,7 +532,32 @@
       "stage": 3,
       "img": "eklue.webp",
       "src": "Wiki_Aniimo_10443.png",
-      "forms": []
+      "forms": [
+        {
+          "id": "coastal",
+          "img": "eklue-coastal.webp",
+          "types": [
+            "wind",
+            "water"
+          ]
+        },
+        {
+          "id": "prismana",
+          "img": "eklue-prismana.webp",
+          "types": [
+            "dark",
+            "wind"
+          ]
+        },
+        {
+          "id": "snowfield",
+          "img": "eklue-snowfield.webp",
+          "types": [
+            "wind",
+            "ice"
+          ]
+        }
+      ]
     },
     {
       "id": "eko",
@@ -446,7 +568,24 @@
       "stage": 1,
       "img": "eko.webp",
       "src": "Wiki_Aniimo_10441.png",
-      "forms": []
+      "forms": [
+        {
+          "id": "coastal",
+          "img": "eko-coastal.webp",
+          "types": [
+            "wind",
+            "water"
+          ]
+        },
+        {
+          "id": "snowfield",
+          "img": "eko-snowfield.webp",
+          "types": [
+            "wind",
+            "ice"
+          ]
+        }
+      ]
     },
     {
       "id": "ekrim",
@@ -661,6 +800,26 @@
       "forms": []
     },
     {
+      "id": "frostwingel",
+      "name": "Frostwingel",
+      "types": [
+        "ice"
+      ],
+      "stage": 3,
+      "img": "frostwingel.webp",
+      "src": "Wiki_Aniimo_10424.png",
+      "forms": [
+        {
+          "id": "prismana",
+          "img": "frostwingel-prismana.webp",
+          "types": [
+            "light",
+            "ice"
+          ]
+        }
+      ]
+    },
+    {
       "id": "fulmintis",
       "name": "Fulmintis",
       "types": [
@@ -690,6 +849,10 @@
       "img": "gachapus.webp",
       "src": "Wiki_Aniimo_10623.png",
       "forms": [
+        {
+          "id": "coastal",
+          "img": "gachapus-coastal.webp"
+        },
         {
           "id": "prismana",
           "img": "gachapus-prismana.webp",
@@ -1193,6 +1356,14 @@
             "water",
             "ice"
           ]
+        },
+        {
+          "id": "reefspire",
+          "img": "jabster-reefspire.webp",
+          "types": [
+            "rock",
+            "ice"
+          ]
         }
       ]
     },
@@ -1206,6 +1377,66 @@
       "img": "jaguaraun.webp",
       "src": "Wiki_Aniimo_10713.png",
       "forms": []
+    },
+    {
+      "id": "jargoyle",
+      "name": "Jargoyle",
+      "types": [
+        "rock"
+      ],
+      "stage": 3,
+      "img": "jargoyle.webp",
+      "src": "Wiki_Aniimo_10663.png",
+      "forms": [
+        {
+          "id": "snowfield",
+          "img": "jargoyle-snowfield.webp",
+          "types": [
+            "rock",
+            "ice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jarley",
+      "name": "Jarley",
+      "types": [
+        "rock"
+      ],
+      "stage": 1,
+      "img": "jarley.webp",
+      "src": "Wiki_Aniimo_10661.png",
+      "forms": [
+        {
+          "id": "snowfield",
+          "img": "jarley-snowfield.webp",
+          "types": [
+            "rock",
+            "ice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jartillary",
+      "name": "Jartillary",
+      "types": [
+        "rock"
+      ],
+      "stage": 3,
+      "img": "jartillary.webp",
+      "src": "Wiki_Aniimo_10664.png",
+      "forms": [
+        {
+          "id": "prismana",
+          "img": "jartillary-prismana.webp",
+          "types": [
+            "dark",
+            "rock"
+          ]
+        }
+      ]
     },
     {
       "id": "jawling",
@@ -1362,6 +1593,54 @@
           "types": [
             "fire",
             "dark"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "malangel",
+      "name": "Malangel",
+      "types": [
+        "ice"
+      ],
+      "stage": 1,
+      "img": "malangel.webp",
+      "src": "Wiki_Aniimo_10421.png",
+      "forms": [
+        {
+          "id": "seacliff",
+          "img": "malangel-seacliff.webp",
+          "types": [
+            "lightning",
+            "ice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "malevsera",
+      "name": "Malevsera",
+      "types": [
+        "ice"
+      ],
+      "stage": 3,
+      "img": "malevsera.webp",
+      "src": "Wiki_Aniimo_10423.png",
+      "forms": [
+        {
+          "id": "prismana",
+          "img": "malevsera-prismana.webp",
+          "types": [
+            "light",
+            "ice"
+          ]
+        },
+        {
+          "id": "seacliff",
+          "img": "malevsera-seacliff.webp",
+          "types": [
+            "lightning",
+            "ice"
           ]
         }
       ]
@@ -1584,7 +1863,12 @@
       "stage": 1,
       "img": "popapus.webp",
       "src": "Wiki_Aniimo_10621.png",
-      "forms": []
+      "forms": [
+        {
+          "id": "coastal",
+          "img": "popapus-coastal.webp"
+        }
+      ]
     },
     {
       "id": "popota",
@@ -1613,8 +1897,24 @@
       "src": "Wiki_Aniimo_10633.png",
       "forms": [
         {
+          "id": "coraldune",
+          "img": "pouchwisp-coraldune.webp",
+          "types": [
+            "dark",
+            "rock"
+          ]
+        },
+        {
           "id": "prismana",
           "img": "pouchwisp-prismana.webp"
+        },
+        {
+          "id": "snowfield",
+          "img": "pouchwisp-snowfield.webp",
+          "types": [
+            "dark",
+            "ice"
+          ]
         }
       ]
     },
@@ -1651,7 +1951,16 @@
       "stage": 1,
       "img": "prawnch.webp",
       "src": "Wiki_Aniimo_10401.png",
-      "forms": []
+      "forms": [
+        {
+          "id": "reefspire",
+          "img": "prawnch-reefspire.webp",
+          "types": [
+            "rock",
+            "ice"
+          ]
+        }
+      ]
     },
     {
       "id": "puffby",
@@ -1662,7 +1971,20 @@
       "stage": 1,
       "img": "puffby.webp",
       "src": "Wiki_Aniimo_10611.png",
-      "forms": []
+      "forms": [
+        {
+          "id": "springwater",
+          "img": "puffby-springwater.webp",
+          "types": [
+            "wind",
+            "water"
+          ]
+        },
+        {
+          "id": "valley",
+          "img": "puffby-valley.webp"
+        }
+      ]
     },
     {
       "id": "reefish",
@@ -1675,6 +1997,14 @@
       "img": "reefish.webp",
       "src": "Wiki_Aniimo_10381.png",
       "forms": [
+        {
+          "id": "grotto",
+          "img": "reefish-grotto.webp",
+          "types": [
+            "dark",
+            "rock"
+          ]
+        },
         {
           "id": "rainfall",
           "img": "reefish-rainfall.webp",
@@ -1797,6 +2127,14 @@
       "img": "scrubbit.webp",
       "src": "Wiki_Aniimo_10543.png",
       "forms": [
+        {
+          "id": "prismana",
+          "img": "scrubbit-prismana.webp",
+          "types": [
+            "light",
+            "water"
+          ]
+        },
         {
           "id": "rainfall",
           "img": "scrubbit-rainfall.webp"
@@ -1972,7 +2310,16 @@
       "stage": 1,
       "img": "squarrel.webp",
       "src": "Wiki_Aniimo_10511.png",
-      "forms": []
+      "forms": [
+        {
+          "id": "valley",
+          "img": "squarrel-valley.webp",
+          "types": [
+            "fire",
+            "dark"
+          ]
+        }
+      ]
     },
     {
       "id": "squashel",
@@ -1983,7 +2330,56 @@
       "stage": 3,
       "img": "squashel.webp",
       "src": "Wiki_Aniimo_10512.png",
-      "forms": []
+      "forms": [
+        {
+          "id": "prismana",
+          "img": "squashel-prismana.webp"
+        },
+        {
+          "id": "valley",
+          "img": "squashel-valley.webp",
+          "types": [
+            "fire",
+            "dark"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stashix",
+      "name": "Stashix",
+      "types": [
+        "rock"
+      ],
+      "stage": 3,
+      "img": "stashix.webp",
+      "src": "Wiki_Aniimo_10683.png",
+      "forms": [
+        {
+          "id": "coraldune",
+          "img": "stashix-coraldune.webp",
+          "types": [
+            "rock",
+            "water"
+          ]
+        },
+        {
+          "id": "nighttime",
+          "img": "stashix-nighttime.webp",
+          "types": [
+            "dark",
+            "rock"
+          ]
+        },
+        {
+          "id": "prismana",
+          "img": "stashix-prismana.webp",
+          "types": [
+            "fire",
+            "rock"
+          ]
+        }
+      ]
     },
     {
       "id": "stellarys",
@@ -2014,6 +2410,53 @@
       ]
     },
     {
+      "id": "streap",
+      "name": "Streap",
+      "types": [
+        "fire"
+      ],
+      "stage": 3,
+      "img": "streap.webp",
+      "src": "Wiki_Aniimo_10673.png",
+      "forms": [
+        {
+          "id": "prismana",
+          "img": "streap-prismana.webp"
+        }
+      ]
+    },
+    {
+      "id": "stromp",
+      "name": "Stromp",
+      "types": [
+        "fire"
+      ],
+      "stage": 3,
+      "img": "stromp.webp",
+      "src": "Wiki_Aniimo_10674.png",
+      "forms": [
+        {
+          "id": "prismana",
+          "img": "stromp-prismana.webp",
+          "types": [
+            "fire",
+            "lightning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stroop",
+      "name": "Stroop",
+      "types": [
+        "fire"
+      ],
+      "stage": 1,
+      "img": "stroop.webp",
+      "src": "Wiki_Aniimo_10671.png",
+      "forms": []
+    },
+    {
       "id": "sugarfish",
       "name": "Sugarfish",
       "types": [
@@ -2022,7 +2465,20 @@
       "stage": 1,
       "img": "sugarfish.webp",
       "src": "Wiki_Aniimo_10591.png",
-      "forms": []
+      "forms": [
+        {
+          "id": "mountain",
+          "img": "sugarfish-mountain.webp",
+          "types": [
+            "rock",
+            "ice"
+          ]
+        },
+        {
+          "id": "springwater",
+          "img": "sugarfish-springwater.webp"
+        }
+      ]
     },
     {
       "id": "sugarslime",
@@ -2033,7 +2489,20 @@
       "stage": 3,
       "img": "sugarslime.webp",
       "src": "Wiki_Aniimo_10593.png",
-      "forms": []
+      "forms": [
+        {
+          "id": "mountain",
+          "img": "sugarslime-mountain.webp",
+          "types": [
+            "rock",
+            "ice"
+          ]
+        },
+        {
+          "id": "springwater",
+          "img": "sugarslime-springwater.webp"
+        }
+      ]
     },
     {
       "id": "sugartini",
@@ -2072,6 +2541,44 @@
       ]
     },
     {
+      "id": "tempecho",
+      "name": "Tempecho",
+      "types": [
+        "water"
+      ],
+      "stage": 1,
+      "img": "tempecho-coraldune.webp",
+      "src": "Wiki_Aniimo_1064101.png",
+      "forms": []
+    },
+    {
+      "id": "tempelody",
+      "name": "Tempelody",
+      "types": [
+        "water"
+      ],
+      "stage": 3,
+      "img": "tempelody.webp",
+      "src": "Wiki_Aniimo_10643.png",
+      "forms": [
+        {
+          "id": "coraldune",
+          "img": "tempelody-coraldune.webp"
+        }
+      ]
+    },
+    {
+      "id": "tempestra",
+      "name": "Tempestra",
+      "types": [
+        "water"
+      ],
+      "stage": 4,
+      "img": "tempestra-prismana.webp",
+      "src": "Wiki_Aniimo_10644.png",
+      "forms": []
+    },
+    {
       "id": "thornblade",
       "name": "Thornblade",
       "types": [
@@ -2100,6 +2607,34 @@
         {
           "id": "towerwood",
           "img": "thornblade-towerwood.webp"
+        }
+      ]
+    },
+    {
+      "id": "tressix",
+      "name": "Tressix",
+      "types": [
+        "rock"
+      ],
+      "stage": 1,
+      "img": "tressix.webp",
+      "src": "Wiki_Aniimo_10681.png",
+      "forms": [
+        {
+          "id": "coraldune",
+          "img": "tressix-coraldune.webp",
+          "types": [
+            "rock",
+            "water"
+          ]
+        },
+        {
+          "id": "nighttime",
+          "img": "tressix-nighttime.webp",
+          "types": [
+            "dark",
+            "rock"
+          ]
         }
       ]
     },
@@ -2251,6 +2786,26 @@
         {
           "id": "snowfield",
           "img": "waleetle-snowfield.webp",
+          "types": [
+            "rock",
+            "ice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wavwal",
+      "name": "Wavwal",
+      "types": [
+        "ice"
+      ],
+      "stage": 3,
+      "img": "wavwal-prismana.webp",
+      "src": "Wiki_Aniimo_1046302.png",
+      "forms": [
+        {
+          "id": "tempest",
+          "img": "wavwal-tempest.webp",
           "types": [
             "rock",
             "ice"
